@@ -1,5 +1,14 @@
-## Hi there 👋
+<h1 align="center"> What’s up! My name is Austin Martinez (He/Him) </h1>
 
+I’m currently a graduate student pursuing a Masters of Environmental Data Science at UC Santa Barbara. I am an aspiring GIS analyst and data scientist. I am passionate about applying my background in GIS, machine learning, and predictive modeling to tackle interdisciplinary problems at the intersection of data and decision-making, while also making complex data accessible to everyone, regardless of educational or cultural background. When I’m not coding you can find me at the nearest fishable body of water trying to catch myself a big one.
+
+### Education
+
+- MS (2026): Environmental Data Science (University of California, Santa Barbara)
+- BS (2024): Biology: Ecology and Environmental Science (CSU, Dominguez Hills)
+
+📝 **Linkedin:** [austinmartinez20](https://www.linkedin.com/in/austinmartinez20/)
+  
 <!--
 **austinmartinez12/austinmartinez12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
